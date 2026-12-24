@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ฟอร์มสมัครงานวิ่ง - วิทยาลัยอาชีวศึกษาสิงห์บุรี</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <h1>ระบบรับสมัครงานวิ่ง</h1>
+      <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
+    </div>
+    <nav class="main-nav" aria-label="เมนูหลัก">
+      <a href="index.html">หน้าหลัก</a>
+      <a href="register.html" class="active">สมัครวิ่ง</a>
+      <a href="applicants.html">รายชื่อผู้สมัคร</a>
+      <a href="summary.html">สรุปผล</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="card form-card">
+      <h2>ฟอร์มสมัครงานวิ่ง</h2>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="citizen-id">เลขบัตรประชาชน (13 หลัก)</label>
+          <input type="text" id="citizen-id" name="citizen_id" placeholder="X-XXXX-XXXXX-XX-X" maxlength="17" required>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="prefix">คำนำหน้า</label>
+            <select id="prefix" name="prefix" required>
+              <option value="">เลือก</option>
+              <option value="นาย">นาย</option>
+              <option value="นาง">นาง</option>
+              <option value="นางสาว">นางสาว</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fullname">ชื่อ-นามสกุล</label>
+            <input type="text" id="fullname" name="fullname" placeholder="กรุณาระบุชื่อ-นามสกุล" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">เบอร์โทรศัพท์</label>
+          <input type="tel" id="phone" name="phone" placeholder="กรุณากรอกเบอร์โทรศัพท์" required>
+        </div>
+
+        <div class="form-group">
+          <label for="distance">ประเภทที่สมัคร</label>
+          <select id="distance" name="distance" required>
+            <option value="">--กรุณาเลือกประเภทการวิ่ง--</option>
+            <option value="3km">3 กิโลเมตร (Fun Run)</option>
+            <option value="5km">5 กิโลเมตร (Mini Run)</option>
+            <option value="10km">10 กิโลเมตร (Mini Marathon)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="shirt-size">ขนาดเสื้อ</label>
+          <select id="shirt-size" name="shirt_size" required>
+            <option value="">--กรุณาเลือกขนาดเสื้อ--</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+            <option value="2XL">2XL</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="register-date">วันที่สมัคร</label>
+          <input type="datetime-local" id="register-date" name="register_date" required>
+        </div>
+
+        <button type="submit" class="btn-primary">บันทึกข้อมูลการสมัคร</button>
+        <p class="form-note">* กรุณาตรวจสอบข้อมูลให้ครบถ้วนก่อนกดบันทึก</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี - วิชาการพัฒนาซอฟต์แวร์รูปแบบเดฟออฟส์ (DevOps)</p>
+  </footer>
+</body>
+</html>
